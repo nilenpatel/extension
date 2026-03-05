@@ -1,0 +1,68 @@
+# Privacy Policy
+
+## Overview
+
+This extension is designed to detect and archive inactive browser tabs to help users organize their browsing sessions and reduce browser clutter. The extension operates locally inside the browser and prioritizes user privacy.
+
+## Information Collected
+
+The extension temporarily accesses limited browsing data necessary for its functionality. This includes:
+
+* Page URL
+* Page title
+* Tab activity status
+* Time of last tab access
+
+This information is used only to determine whether a tab is inactive and to allow the user to restore archived tabs later.
+
+## How Data Is Used
+
+The collected data is used exclusively to support the core functionality of the extension, which includes:
+
+* Detecting inactive tabs
+* Archiving unused tabs
+* Allowing users to restore archived tabs
+* Displaying archived tab information in the extension interface
+
+No collected information is used for analytics, advertising, profiling, or tracking.
+
+## Data Storage
+
+All data is stored locally within the user's browser using the browser's local storage system. The extension does not store data on external servers.
+
+Stored information may include:
+
+* Archived tab URLs
+* Tab titles
+* Timestamp of last activity
+* User preferences related to inactivity duration
+
+Users can clear this data at any time by removing archived tabs or uninstalling the extension.
+
+## Data Sharing
+
+The extension does not sell, transfer, or share user data with third parties.
+
+No browsing data is transmitted outside of the user’s device.
+
+## Remote Code
+
+The extension does not load or execute remote code. All scripts required for functionality are packaged directly within the extension.
+
+## User Control
+
+Users retain full control over their data. Users may:
+
+* Restore archived tabs
+* Clear archived tab data
+* Remove the extension at any time
+
+Uninstalling the extension removes all locally stored data.
+
+## Changes to This Policy
+
+This privacy policy may be updated if the extension functionality changes. Any updates will be reflected in the latest version of the policy.
+
+## Contact
+
+For questions regarding this privacy policy, contact the developer through the extension listing page.
